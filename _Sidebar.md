@@ -6,8 +6,7 @@
 [devices](https://github.com/DaveL17/Announcements/wiki/devices)  
 [download](https://github.com/DaveL17/Announcements/releases)  
 [feature requests](https://github.com/DaveL17/Announcements/wiki/features_and_bugs)  
-[forum](https://forums.indigodomo.com/viewforum.php?f=248)
-
+[forum](https://forums.indigodomo.com/viewforum.php?f=248)  
 [faqs](https://github.com/DaveL17/Announcements/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/Announcements/wiki/installation)  
 [menu items](https://github.com/DaveL17/Announcements/wiki/menu_items)  
