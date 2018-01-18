@@ -41,12 +41,31 @@ There are four field in the Announcements creator:
   announcement. This interval will override the refresh frequency 
   setting set in the [Plugin Configuration](configuration.md).
 
+There are six buttons in the Announcements creator.
+1. Speak Announcement - the Speak Announcement button serves two
+purposes: 1) if there is text entered into the Announcement field, 
+the text will be spoken, or 2) if an announcement is selected in the 
+Anouncements List, the selected announcement will be spoken.
+1. Save Announcement - use the Save Announcement button to save the 
+announcement that is currently being edited. All fields must be 
+completed for the Save Announcement button to work.
+1. Edit Announcement - select an existing announcement from the 
+Announcements List and then select the Edit Announcement button to 
+edit the selected announcement.
+1. Delete Announcement - select an existing announcement from the 
+Announcements List and then select the Delete Announcement button to 
+delete the announcement.  CAUTION! This action cannot be undone.
+1. Duplicate Announcement - select an existing announcement from the 
+Announcements List and then select the Duplicate Announcement button 
+to create a duplicate of the selected announcement.
+1. Clear Fields - clears all the Announcement Creator fields.
+ 
 - *Substitution Generator*  
   The substitution generator is a handy tool that can be used to
 quickly create Indigo substitutions for use in your announcement 
 string. This is a temporary tool--meaning that it is used to 
 create the substitution string so that you can copy and paste it 
-into your announcement. However, any susbstitution that you create 
+into your announcement. However, any substitution that you create 
 using the tool will disappear when you close the dialog box.
 
 ![Announcements Device Configuration Dialog](img/img_pluginAnnouncementsDevice.png)

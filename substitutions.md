@@ -13,6 +13,7 @@ the plugin's built-in modifiers is:  <<*something to modify*, *modifier*>>
 |:---:|:---:|
 | <<now, ct:%-I:%M%p>> | "One Fifty Five PM" |
 | <<now, ct:%A>> | "Wendesday" |
+| Foo |
 
 The plugin should be able to support all standard 
 [Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior). 
