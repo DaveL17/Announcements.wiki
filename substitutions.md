@@ -3,19 +3,16 @@
 in the Announcements Device dialog. The complete list of modifiers 
 is described here.
 
----
-
   The full construction of an announcement substitution when using 
-the plugin's built-in modifiers is:  <<*something to modify*, *modifier*>>
+the plugin's built-in modifiers is:  `<<*something to modify*, *modifier*>>`
 
 ---
 | Current Time | [ct:#] |
 |:---:|:---:|
 | <<now, ct:%-I:%M%p>> | "One Fifty Five PM" |
-| <<now, ct:%A>> | "Wendesday" |
-| Foo |
+| <<now, ct:%A>> | "Wednesday" |
 
-The plugin should be able to support all standard 
+Note: The plugin should be able to support all standard 
 [Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior). 
 'now' only works with the Current Time [ct:] modifier.
 
@@ -24,7 +21,7 @@ The plugin should be able to support all standard
 | <<2018-01-01 12:34:56.123456, dt:%H:%M>> | " Twelve Thirty Four "|
 | <<%%d:12345678:currentObservation%%, dt:%H:%M>> | " Twelve Thirty Four "|
 
-The plugin should be able to support all standard 
+Note: The plugin should be able to support all standard 
 [Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior). 
 'now' does not work with the Datetime [dt:] modifier.
 
@@ -33,9 +30,9 @@ The plugin should be able to support all standard
 | <<123.456, n:0>> | "One Hundred and Twenty Three" |
 | <<123.456, n:1>> | "One Hundred and Twenty Three Point Five" |
 | <<123.456, n:2>> | "One Hundred and Twenty Three Point Four Six" |
-| <<123.556, n:2>> | "One Hundred and Twenty Four" |
+| <<123.556, n:0>> | "One Hundred and Twenty Four" |
 
-The Numerics modifier will round the value to the appropriate decimal
+Note: The Numerics modifier will round the value to the appropriate decimal
 places.
 
 | Indigo Substitutions | [%%d:DEVICE ID:STATE NAME%%]<br>[%%v:VARIABLE ID%%]|
@@ -46,8 +43,8 @@ places.
 Note: you do not need to put Indigo substitutions within brackets 
 unless you are also using a modifier; however, if brackets are 
 used, they will not affect speech.  For example, these two 
-substitutiions are identical when spoken:  
-%%d:12345678:intro%% or <<%%d:12345678:intro%%>>
+substitutions are identical when spoken:  
+`%%d:12345678:intro%%` or `<<%%d:12345678:intro%%>>`
 
 If you see a need for a new kind of substitution, please post a 
 [Feature Request](features_and_bugs.md).
