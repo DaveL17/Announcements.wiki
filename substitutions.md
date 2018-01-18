@@ -6,6 +6,14 @@ is described here.
   The full construction of an announcement substitution when using 
 the plugin's built-in modifiers is:  `<<*something to modify*, *modifier*>>`
 
+A complete, complex announcement might look something like this:  
+
+`%%d:24058256:intro%%. It's <<%%v:1289138982%%, dt:%A>> at <<now, ct:%-I:%M%p>>. The current temperature is <<%%d:1149686816:temp%%, n:0>> degrees.`  
+
+This announcement constructor would result in something like:  
+
+`"Good afternoon. It's Tuesday at 3:24 pm. The current temperature is 42 degrees."` 
+
   The tables below show each type of announcement modifier and the 
 resulting announcement that will be spoken. 
 
@@ -15,8 +23,8 @@ resulting announcement that will be spoken.
 | <<now, ct:%A>> | "Wednesday" |
 
 Note: The plugin should be able to support all standard 
-[Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior). 
-'now' only works with the Current Time [ct:] modifier.
+[Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).  
+Note: the term 'now' only works with the Current Time [ct:] modifier.
 
 | Datetime | [dt:#] |
 |:---:|:---:|
@@ -25,8 +33,8 @@ Note: The plugin should be able to support all standard
 | <<%%v:12345678%%, dt:%H:%M>> | "Twelve Thirty Four" |
 
 Note: The plugin should be able to support all standard 
-[Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior). 
-'now' does not work with the Datetime [dt:] modifier.
+[Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).   
+Note: the term 'now' does not work with the Datetime [dt:] modifier.
 
 | Numerics | [n:#] |
 |:---:|:---:|
