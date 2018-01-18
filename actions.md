@@ -1,4 +1,4 @@
-There are two Indigo Actions available in the Announcmeents plugin. 
+There are two Indigo Actions available in the Announcements plugin. 
 The Actions are found within the Device Actions group, under
 Announcements Controls.
 

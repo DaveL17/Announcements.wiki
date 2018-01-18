@@ -77,7 +77,7 @@ like this: 'Hello world. It's currently <<now, ct:%H:%M>>.'
 (without quotes).  That's even better still.
 
   You can also substitute Indigo device states and variable values 
-using the constructions given at the tope of the device dialog box. 
+using the constructions given at the top of the device dialog box. 
 The 'For Example' announcement string results in a nice, complex 
 announcement.  "Good afternoon. It's Tuesday at 3:24 pm. The current 
 temperature is 42 degrees."

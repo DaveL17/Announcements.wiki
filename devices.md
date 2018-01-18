@@ -45,7 +45,7 @@ There are six buttons in the Announcements creator.
 1. Speak Announcement - the Speak Announcement button serves two
 purposes: 1) if there is text entered into the Announcement field, 
 the text will be spoken, or 2) if an announcement is selected in the 
-Anouncements List, the selected announcement will be spoken.
+Announcements List, the selected announcement will be spoken.
 1. Save Announcement - use the Save Announcement button to save the 
 announcement that is currently being edited. All fields must be 
 completed for the Save Announcement button to work.
