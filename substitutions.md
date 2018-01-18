@@ -1,19 +1,19 @@
 
-There are several helpful examples of substitution syntax available 
+  There are several helpful examples of substitution syntax available 
 in the Announcements Device dialog. The complete list of modifiers 
 is described here.
 
 ---
 
-The full construction of an announcement substitution when using 
-the plugin's built-in modifiers is:  
-<<*something to modify*, *modifier*>>
+  The full construction of an announcement substitution when using 
+the plugin's built-in modifiers is:  <<*something to modify*, *modifier*>>
 
 ---
 | Current Time | [ct:#] |
 |:---:|:---:|
 | <<now, ct:%-I:%M%p>> | "One Fifty Five PM" |
 | <<now, ct:%A>> | "Wendesday" |
+
 The plugin should be able to support all standard 
 [Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior). 
 'now' only works with the Current Time [ct:] modifier.
