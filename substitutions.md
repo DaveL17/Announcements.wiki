@@ -1,10 +1,14 @@
+
 There are several helpful examples of substitution syntax available 
 in the Announcements Device dialog. The complete list of modifiers 
 is described here.
+
 ---
+
 The full construction of an announcement substitution when using 
 the plugin's built-in modifiers is:  
 <<*something to modify*, *modifier*>>
+
 ---
 | Current Time | [ct:#] |
 |:---:|:---:|
