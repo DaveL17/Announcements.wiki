@@ -46,8 +46,7 @@ Note: you do not need to put Indigo substitutions within brackets
 unless you are also using a modifier; however, if brackets are 
 used, they will not affect speech.  For example, these two 
 substitutiions are identical when spoken:  
-%%d:12345678:intro%%  
-<<%%d:12345678:intro%%>>
+%%d:12345678:intro%% or <<%%d:12345678:intro%%>>
 
 If you see a need for a new kind of substitution, please post a 
 [Feature Request](features_and_bugs.md).
