@@ -1,7 +1,7 @@
 There are two types of plugin devices available in the Announcements
 plugin.
 
-- *Announcements Device*  
+*Announcements Device*  
   The Announcements device is the main device type. This device is
 used to construct the individual announcement strings that will be 
 used for announcements.
@@ -51,7 +51,7 @@ using the tool will disappear when you close the dialog box.
 
 ![Announcements Device Configuration Dialog](img/img_pluginAnnouncementsDevice.png)
 
-- *Salutations Device*  
+*Salutations Device*  
   The Salutations Device type is used to create strings that are 
 "time-aware" -- in other words, these announcements will be 
 different depending on the time of day.  There are two salutations:
