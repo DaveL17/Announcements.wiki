@@ -9,6 +9,7 @@
 [faqs](https://github.com/DaveL17/Announcements/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/Announcements/wiki/installation)  
 [menu items](https://github.com/DaveL17/Announcements/wiki/menu_items)  
+[privacy](https://github.com/DaveL17/Announcements/wiki/privacy)  
 [requirements](https://github.com/DaveL17/Announcements/wiki/requirements)  
 [scripting](https://github.com/DaveL17/Announcements/wiki/scripting)  
 [substitutions](https://github.com/DaveL17/Announcements/wiki/substitutions)  
