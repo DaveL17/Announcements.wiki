@@ -12,7 +12,7 @@ into three sections:
 - *Examples*  
 These are handy reminders of the various constructions used to
 create complex announcements.  More information on these 
-constructions is provided on the [Tutorials Page](tutorials.md).
+constructions is provided on the [Tutorials Page](tutorials).
 
 - *Announcements*  
 The Announcement creator is where most of the magic happens. This 
@@ -39,7 +39,7 @@ There are four field in the Announcements creator:
     The refresh interval will appear in the Refresh Interval field. 
   This field is also used to set the refresh interval for a new
   announcement. This interval will override the refresh frequency 
-  setting set in the [Plugin Configuration](configuration.md).
+  setting set in the [Plugin Configuration](configuration).
 
 There are six buttons in the Announcements creator.
 1. Speak Announcement - the Speak Announcement button serves two
