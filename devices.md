@@ -22,7 +22,7 @@ various announcements.
 There are four field in the Announcements creator:
   - *Announcements*  
     This is the list of announcements that have been created for
-  this Announcements device. If the field is blank, there are no 
+  this Announcements device. If the field is blank, there are   no 
   announcements associated with this device.
   
   - *Name*  
