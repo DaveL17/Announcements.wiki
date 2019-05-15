@@ -63,4 +63,4 @@ substitutions are identical when spoken:
 [More information on Indigo substitutions.](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:plugins:variable_substitution)
 
 If you see a need for a new kind of substitution, please post a 
-[Feature Request](features_and_bugs.md).
+[Feature Request](features%20and%20bugs.md).
