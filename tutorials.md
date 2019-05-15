@@ -6,7 +6,7 @@ name and select Device Type: Announcements. For Model, select
 Announcements Device.  The Configure Announcements Device dialog 
 will open.  It will look something like this:
 
-![Announcements Device Dialog](img/img_pluginAnnouncementsDevice.png)
+![Announcements Device Dialog](img/img_plugin_announcements_device.png)
 
 If it's a new device, it will not have any announcements listed in 
 the Announcements List. There are three components to any 

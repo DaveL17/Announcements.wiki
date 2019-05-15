@@ -12,7 +12,7 @@ into three sections:
 - *Examples*  
 These are handy reminders of the various constructions used to
 create complex announcements.  More information on these 
-constructions is provided on the [Tutorials Page](tutorials).
+constructions is provided on the [Tutorials Page](tutorials.md).
 
 - *Announcements*  
 The Announcement creator is where most of the magic happens. This 
@@ -39,7 +39,7 @@ There are four field in the Announcements creator:
     The refresh interval will appear in the Refresh Interval field. 
   This field is also used to set the refresh interval for a new
   announcement. This interval will override the refresh frequency 
-  setting set in the [Plugin Configuration](configuration).
+  setting set in the [Plugin Configuration](configuration.md).
 
 There are six buttons in the Announcements creator.
 1. Speak Announcement - the Speak Announcement button serves two
@@ -68,7 +68,7 @@ create the substitution string so that you can copy and paste it
 into your announcement. However, any substitution that you create 
 using the tool will disappear when you close the dialog box.
 
-![Announcements Device Configuration Dialog](img/img_pluginAnnouncementsDevice.png)
+![Announcements Device Configuration Dialog](img/img_plugin_announcements_device.png)
 
 _**Salutations Device**_  
   The Salutations Device type is used to create strings that are 
@@ -92,4 +92,4 @@ different depending on the time of day.  There are two salutations:
     Once established, you can reference Salutations values like you 
   would any other device state.  For example, %%d:12345678:intro%%.
     
-![Salutations Device Configuration Dialog](img/img_pluginSalutationsDevice.png)
+![Salutations Device Configuration Dialog](img/img_plugin_salutations_device.png)

@@ -1,4 +1,4 @@
-# ![Menu Items](img/img_pluginMenuItems.png)
+# ![Menu Items](img/img_plugin_menu_items.png)
 
 The following description assumes that you have the plugin enabled in
 Indigo.

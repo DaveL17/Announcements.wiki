@@ -26,4 +26,4 @@ activity. The logging levels are inclusive of "higher" levels. In
 other words, if you set the level to Informational Messages, 
 you'll also receive all Warnings, Errors and Critical messages.
 
-![Plugin Configuration Dialog](img/img_pluginConfigDialog.png)
+![Plugin Configuration Dialog](img/img_plugin_config_dialog.png)
