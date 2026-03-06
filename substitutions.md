@@ -23,7 +23,7 @@ resulting announcement that will be spoken.
 | <<now, ct:%A>> | "Wednesday" |
 
 Note: The plugin should be able to support all standard 
-[Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).  
+[Python datetime specifiers](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior).  
 Note: the term 'now' only works with the Current Time [ct:] modifier.
 
 | Datetime | [dt:#] |
@@ -33,8 +33,7 @@ Note: the term 'now' only works with the Current Time [ct:] modifier.
 | <<%%v:12345678%%, dt:%H:%M>> | "Twelve Thirty Four" |
 
 Note: The plugin should be able to support all standard 
-[Python datetime specifiers](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).   
-Note: the term 'now' does not work with the Datetime [dt:] modifier.
+[Python datetime specifiers](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior).   
 
 | Numerics | [n:#] |
 |:---:|:---:|

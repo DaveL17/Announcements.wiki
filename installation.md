@@ -3,5 +3,6 @@ other Indigo plugin.  After you have downloaded the plugin to
 the Indigo server machine, double-click on the file and let 
 Indigo do the rest.
 
-There are no special dependencies or third-party python modules
-that need to be installed with the Announcements plugin.
+The Announcements plugin requires one third-party Python module:
+`python-dateutil`. This is typically pre-installed in the Indigo
+environment, so no manual installation should be needed.

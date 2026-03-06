@@ -7,17 +7,13 @@ There are three main sections to the plugin configuration settings.
 updates. A value of 15 means that all plugin device announcements
 will be refreshed every 15 seconds.
 
-- *Plugin Update Notifications*  
-  The plugin update notification settings tell the plugin to 
-alert you when a new version of the plugin is available. To 
-enable notifications, check the appropriate box and enter a 
-valid email address. This facility also requires that the 
-user enable Indigo’s ability to send and receive email 
-messages. The plugin does not send messages on its own or 
-collect any information about usage. All personal information 
-is stored on the user’s machine.
+- *Save to Variable*
+When checked, the plugin will save a copy of the most recently spoken
+announcement to an Indigo variable named `spoken_announcement_raw` each
+time the Speak Announcement button is pressed. Note: the variable must
+be created manually in Indigo before this feature will work.
 
-- *Debugging*  
+- *Debugging*
 The Announcements plugin takes advantage of Indigo 7's enhanced 
 debug logging facility. The default for logging is "Warning" which 
 will alert you only to issues that you may want to address. Select 
