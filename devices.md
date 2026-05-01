@@ -16,13 +16,13 @@ constructions is provided on the [Tutorials Page](tutorials.md).
 
 - *Announcements*  
 The Announcement creator is where most of the magic happens. This 
-set of tools is used to create, test, save, edit  and delete your 
+set of tools is used to create, test, save, edit and delete your 
 various announcements. 
 
-There are four field in the Announcements creator:
+There are four fields in the Announcements creator:
   - *Announcements*  
     This is the list of announcements that have been created for
-  this Announcements device. If the field is blank, there are   no 
+  this Announcements device. If the field is blank, there are no 
   announcements associated with this device.
   
   - *Name*  

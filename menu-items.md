@@ -36,3 +36,6 @@ Select this option to display information about the plugin environment in the In
 - *Refresh Announcements*
 Selecting this menu item will force all announcements to be 
 refreshed.
+
+- *Report an Issue*
+Select this option to open the plugin's GitHub issue tracker in your browser.

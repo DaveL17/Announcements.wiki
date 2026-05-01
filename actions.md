@@ -20,4 +20,4 @@ variable value. The plugin will try to convert the value to
 something that can be spoken, but there are likely things that
 will not lend themselves to the conversion. There's little
 danger in trying. 
-![Refresh Announcement](img/img_action_speak_announcement.png)
+![Speak Announcement](img/img_action_speak_announcement.png)

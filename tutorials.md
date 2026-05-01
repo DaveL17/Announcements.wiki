@@ -22,9 +22,9 @@ announcement: Name, Announcement and Refresh Interval.
   Announcement Field type 'Hello world.' (without quotes).
   
   - *Refresh Interval*  
-    In the refresh interval field, let's type '900' (without quotes). 
+    In the refresh interval field, let's type '15' (without quotes). 
   This means that we would like the plugin to refresh our announcement every 15 
-  minutes (15 x 60 seconds).
+  minutes.
   
   If you would like to hear your announcement read aloud, click on 
 the Speak Announcement button. The plugin will also write a copy of 
@@ -66,14 +66,14 @@ setting the modifier apart with double greater-than and double
 less-than characters. But we also need to include a reference to 
 what it is that we're modifying. Let's edit our substitution 
 string by placing these characters in the announcement string 
-like this '<<<now, ct:%H:%M>>>'. Click the Speak Announcement 
+like this '<<now, ct:%H:%M>>'. Click the Speak Announcement 
 button again. That's better. 
 
   But it's not entirely helpful as an announcement either, is it?  
 Let's add more to our string to make it more listener friendly. 
 Let's add some more text to have the announcement make even more 
 sense. Edit your announcement string so that the full string looks 
-like this: 'Hello world. It's currently <<now, ct:%H:%M>>.' 
+like this: "Hello world. It's currently <<now, ct:%H:%M>>." 
 (without quotes).  That's even better still.
 
   You can also substitute Indigo device states and variable values 

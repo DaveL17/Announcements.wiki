@@ -14,7 +14,7 @@ time the Speak Announcement button is pressed. Note: the variable must
 be created manually in Indigo before this feature will work.
 
 - *Debugging*
-The Announcements plugin takes advantage of Indigo 7's enhanced 
+The Announcements plugin takes advantage of Indigo's enhanced 
 debug logging facility. The default for logging is "Warning" which 
 will alert you only to issues that you may want to address. Select 
 "Informational Messages" to see select notifications of plugin 

@@ -59,7 +59,7 @@ unless you are also using a modifier; however, if brackets are
 used, they will not affect speech.  For example, these two 
 substitutions are identical when spoken:  
 `%%d:12345678:intro%%` or `<<%%d:12345678:intro%%>>`  
-[More information on Indigo substitutions.](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:plugins:variable_substitution)
+[More information on Indigo substitutions.](https://www.indigodomo.com/docs/plugins:variable_substitution)
 
 If you see a need for a new kind of substitution, please post a 
-[Feature Request](features%20and%20bugs.md).
+[Feature Request](features-and-bugs.md).
