@@ -1,10 +1,8 @@
 
-  There are several helpful examples of substitution syntax available 
-in the Announcements Device dialog. The complete list of modifiers 
-is described here.
+  There are several helpful examples of substitution syntax available in the Announcements Device dialog. The complete
+  list of modifiers is described here.
 
-  The full construction of an announcement substitution when using 
-the plugin's built-in modifiers is:  `<<*something to modify*, *modifier*>>`
+  The full construction of an announcement substitution when using the plugin's built-in modifiers is:  `<<*something to modify*, *modifier*>>`
 
 A complete, complex announcement might look something like this:  
 
@@ -14,8 +12,7 @@ This announcement constructor would result in something like:
 
 `"Good afternoon. It's Tuesday at 3:24 pm. The current temperature is 42 degrees."` 
 
-  The tables below show each type of announcement modifier and the 
-resulting announcement that will be spoken. 
+  The tables below show each type of announcement modifier and the resulting announcement that will be spoken.
 
 | Current Time | [ct:#] |
 |:---:|:---:|
@@ -44,8 +41,7 @@ Note: The plugin should be able to support all standard
 | <<%%d:12345678:state%%, n:0>> | "One Hundred and Twenty Four"|
 | <<%%v:12345678%%, n:0>> | "One Hundred and Twenty Four" |
 
-Note: The Numerics modifier will round the value to the appropriate decimal
-places.
+Note: The Numerics modifier will round the value to the appropriate decimal places.
 
 ---
 
@@ -54,12 +50,9 @@ places.
 | %%d:12345678:temp%% | Substitutes the state 'temp' for device 12345678. |
 | %%v:12345678%% | Substitutes the value for variable 12345678. | 
 
-Note: you do not need to put Indigo substitutions within brackets 
-unless you are also using a modifier; however, if brackets are 
-used, they will not affect speech.  For example, these two 
-substitutions are identical when spoken:  
+Note: you do not need to put Indigo substitutions within brackets unless you are also using a modifier; however, if
+brackets are used, they will not affect speech. For example, these two substitutions are identical when spoken:  
 `%%d:12345678:intro%%` or `<<%%d:12345678:intro%%>>`  
 [More information on Indigo substitutions.](https://www.indigodomo.com/docs/plugins:variable_substitution)
 
-If you see a need for a new kind of substitution, please post a 
-[Feature Request](features-and-bugs.md).
+If you see a need for a new kind of substitution, please post a [Feature Request](features-and-bugs.md).
