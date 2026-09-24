@@ -12,16 +12,23 @@ This announcement constructor would result in something like:
 
 `"Good afternoon. It's Tuesday at 3:24 pm. The current temperature is 42 degrees."` 
 
-  The tables below show each type of announcement modifier and the resulting announcement that will be spoken.
+  The tables below show each type of announcement modifier and an example of how the resulting announcement will
+  sound when read aloud by your text-to-speech engine. Note that this is the *spoken* rendition, not the literal
+  text the plugin substitutes into the announcement string — for example, the Numerics modifier `<<123.456, n:2>>`
+  is stored and passed to the speech service as the plain text `"123.46"`; the "One Hundred and Twenty Three Point
+  Four Six" shown below is how that text is expected to sound once spoken. Actual pronunciation depends on the
+  speech service/voice you're using.
 
 | Current Time | [ct:#] |
 |:---:|:---:|
 | <<now, ct:%-I:%M%p>> | "One Fifty Five PM" |
 | <<now, ct:%A>> | "Wednesday" |
 
-Note: The plugin should be able to support all standard 
-[Python datetime specifiers](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior).  
-Note: the term 'now' only works with the Current Time [ct:] modifier.
+Note: The plugin supports most standard
+[Python datetime specifiers](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior);
+a few less-common ISO calendar codes (`%G`, `%u`, `%V`) are not supported.  
+Note: the term 'now' can be used as the value with either the Current Time [ct:] or Datetime [dt:] modifier to
+represent the current date/time.
 
 | Datetime | [dt:#] |
 |:---:|:---:|
@@ -29,8 +36,7 @@ Note: the term 'now' only works with the Current Time [ct:] modifier.
 | <<%%d:12345678:state%%, dt:%H:%M>> | "Twelve Thirty Four"|
 | <<%%v:12345678%%, dt:%H:%M>> | "Twelve Thirty Four" |
 
-Note: The plugin should be able to support all standard 
-[Python datetime specifiers](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior).   
+Note: The same datetime specifier support noted above applies here as well.
 
 | Numerics | [n:#] |
 |:---:|:---:|
