@@ -13,6 +13,5 @@
 [requirements](https://github.com/DaveL17/Announcements/wiki/requirements)  
 [scripting](https://github.com/DaveL17/Announcements/wiki/scripting)  
 [substitutions](https://github.com/DaveL17/Announcements/wiki/substitutions)  
-[triggers](https://github.com/DaveL17/Announcements/wiki/triggers)  
-[testimonials](https://github.com/DaveL17/Announcements/wiki/testimonials)  
+[triggers](https://github.com/DaveL17/Announcements/wiki/triggers)
 [tutorials](https://github.com/DaveL17/Announcements/wiki/tutorials)  
